@@ -1,0 +1,12 @@
+# Standard Project Ignores
+node_modules/
+build/
+.dart_tool/
+.firebase/
+.idea/
+.env*
+*.log
+# Exclude tmp because it contains secrets blocking the push
+tmp/
+# Exclude .sixth internal tools
+.sixth/

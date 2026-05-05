@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "602421739140",
+    "project_id": "agentmitra-c7415",
+    "storage_bucket": "agentmitra-c7415.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602421739140:android:19624f6c9b40dc81780cd1",
+        "android_client_info": {
+          "package_name": "com.example.agentmitra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "602421739140-mbkoosaul2ru0m15um4r606jp47r877m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.agentmitra",
+            "certificate_hash": "75d884ed98e01187a57ec54b91ab4708596be3d5"
+          }
+        },
+        {
+          "client_id": "602421739140-54kfdiq7ja2ms96es3nu953ffvs70gb5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXKMIA19AIsNXXyuild-Gm3PNYP_D27xM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "602421739140-54kfdiq7ja2ms96es3nu953ffvs70gb5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602421739140:android:f85e38fbef013776780cd1",
+        "android_client_info": {
+          "package_name": "com.vyaptix.agentmitra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "602421739140-54kfdiq7ja2ms96es3nu953ffvs70gb5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXKMIA19AIsNXXyuild-Gm3PNYP_D27xM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "602421739140-54kfdiq7ja2ms96es3nu953ffvs70gb5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

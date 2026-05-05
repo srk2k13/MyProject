@@ -1,0 +1,12 @@
+{"users": [
+{
+  "localId": "kvzOLHRHsDaZklTGEtsD2RD7Nkl1",
+  "email": "agent@agentmitra.com",
+  "emailVerified": false,
+  "passwordHash": "rYZv9pslhrw3/w2LX+liRxOcQod26Ki3TeUJDkLqoPI8kA1brB62NepiaJTuYrKxNDQHQV/MzQoedhOmRdp+4A==",
+  "salt": "MyIPOIIAsoRGEg==",
+  "lastSignedInAt": "1767308443557",
+  "createdAt": "1767307819462",
+  "disabled": false,
+  "providerUserInfo": []
+}]}
